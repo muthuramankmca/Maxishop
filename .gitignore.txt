@@ -1,0 +1,14 @@
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.cache
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Database files (SQL files-ஐ வேணும்னா ignore பண்ணலாம்)
+# *.sql

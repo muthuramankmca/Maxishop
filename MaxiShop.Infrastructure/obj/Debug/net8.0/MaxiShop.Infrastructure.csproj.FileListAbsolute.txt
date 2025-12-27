@@ -1,0 +1,17 @@
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\bin\Debug\net8.0\MaxiShop.Infrastructure.deps.json
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\bin\Debug\net8.0\MaxiShop.Infrastructure.runtimeconfig.json
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\bin\Debug\net8.0\MaxiShop.Infrastructure.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\bin\Debug\net8.0\MaxiShop.Infrastructure.pdb
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\bin\Debug\net8.0\MaxiShop.Domain.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\bin\Debug\net8.0\MaxiShop.Domain.pdb
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.6878420D.Up2Date
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\refint\MaxiShop.Infrastructure.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.pdb
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.genruntimeconfig.cache
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\ref\MaxiShop.Infrastructure.dll

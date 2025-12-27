@@ -1,0 +1,7 @@
+﻿
+
+
+
+Select * from tblBrand
+
+

@@ -1,0 +1,6 @@
+﻿
+
+
+
+Select * from sys.tables
+

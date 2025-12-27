@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxiShop.Web", "..\..\..\Desktop\mxingshop\Src\MaxiShop.Web\MaxiShop.Web.csproj", "{7056AAD3-B723-79AC-7DB3-21E0F56E1D33}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxiShop.Application", "MaxiShop.Application\MaxiShop.Application.csproj", "{F9B6761C-0D0F-462C-9294-3E8A64B1E281}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxiShop.Domain", "MaxiShop.Domain\MaxiShop.Domain.csproj", "{C6AC100A-EB88-4EEC-829D-08490043AECF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxiShop.Infrastructure", "MaxiShop.Infrastructure\MaxiShop.Infrastructure.csproj", "{BA0634D1-3B96-4E2E-8AB1-372725CAB746}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0E192A8E-1322-414D-97C3-F912B0781BDD}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7056AAD3-B723-79AC-7DB3-21E0F56E1D33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7056AAD3-B723-79AC-7DB3-21E0F56E1D33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7056AAD3-B723-79AC-7DB3-21E0F56E1D33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7056AAD3-B723-79AC-7DB3-21E0F56E1D33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9B6761C-0D0F-462C-9294-3E8A64B1E281}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9B6761C-0D0F-462C-9294-3E8A64B1E281}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9B6761C-0D0F-462C-9294-3E8A64B1E281}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9B6761C-0D0F-462C-9294-3E8A64B1E281}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6AC100A-EB88-4EEC-829D-08490043AECF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6AC100A-EB88-4EEC-829D-08490043AECF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6AC100A-EB88-4EEC-829D-08490043AECF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6AC100A-EB88-4EEC-829D-08490043AECF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA0634D1-3B96-4E2E-8AB1-372725CAB746}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA0634D1-3B96-4E2E-8AB1-372725CAB746}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA0634D1-3B96-4E2E-8AB1-372725CAB746}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA0634D1-3B96-4E2E-8AB1-372725CAB746}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7056AAD3-B723-79AC-7DB3-21E0F56E1D33} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F9B6761C-0D0F-462C-9294-3E8A64B1E281} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{C6AC100A-EB88-4EEC-829D-08490043AECF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{BA0634D1-3B96-4E2E-8AB1-372725CAB746} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55F79618-4C9B-4F87-9CE8-3BD92B5BD4EB}
+	EndGlobalSection
+EndGlobal
