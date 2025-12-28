@@ -18,7 +18,7 @@ namespace MaxiShop.Application
         public static IServiceCollection AddApplicationService(this IServiceCollection services)
         {
             services.AddAutoMapper(typeof(MappingProfile));
-
+            services.AddScoped(typeof(IPaginationService<,>), typeof(PaginationService<,>)); 
             services.AddScoped<ICategoryService, CategoryServices>(); // ✅ Correct!
             services.AddScoped<IBrandService, BrandService>(); // ✅ Correct!
             services.AddScoped<IProductService, ProductService>(); // ✅ Correct!

@@ -15,3 +15,4 @@ C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Application\obj\Debug\net8.0\Maxi
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Application\obj\Debug\net8.0\refint\MaxiShop.Application.dll
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Application\obj\Debug\net8.0\MaxiShop.Application.pdb
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Application\obj\Debug\net8.0\ref\MaxiShop.Application.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Application\obj\Debug\net8.0\MaxiShop.Application.sourcelink.json

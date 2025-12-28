@@ -9,7 +9,7 @@ namespace MaxiShop.Domain.Contracts
 {
     public interface IProductRepository : IGenericRepository<Product>
     {
-        Task<IEnumerable<Product>> GetAllProductsAsync();
+        Task<List<Product>> GetAllProductsAsync();
         Task<Product> GetDetailsAsync(int id);
         Task UpdateAsync(Product product);
     }

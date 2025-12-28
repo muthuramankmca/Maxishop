@@ -9,3 +9,4 @@ C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Domain\obj\Debug\net8.0\MaxiShop.
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Domain\obj\Debug\net8.0\refint\MaxiShop.Domain.dll
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Domain\obj\Debug\net8.0\MaxiShop.Domain.pdb
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Domain\obj\Debug\net8.0\ref\MaxiShop.Domain.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Domain\obj\Debug\net8.0\MaxiShop.Domain.sourcelink.json

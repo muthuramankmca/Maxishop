@@ -19,7 +19,7 @@ namespace MaxiShop.Infrastructure.Repositories
 
     
 
-        public async Task<IEnumerable<Product>> GetAllProductsAsync()
+        public async Task<List<Product>> GetAllProductsAsync()
         {
             return await _dBContext.tblProduct.Include(x => x.Category).Include(x => x.Brand).AsNoTracking().ToListAsync();
         }

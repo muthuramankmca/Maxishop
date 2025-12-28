@@ -15,3 +15,4 @@ C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\r
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.pdb
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.genruntimeconfig.cache
 C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\ref\MaxiShop.Infrastructure.dll
+C:\Users\LENOVO\source\repos\MaxiShop\MaxiShop.Infrastructure\obj\Debug\net8.0\MaxiShop.Infrastructure.sourcelink.json
